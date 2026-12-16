@@ -1,0 +1,4 @@
+Split,Rows,Unique_Movies,Non_Spoiler,Spoiler,Spoiler_Pct
+Train,35000,1093,25824,9176,26.22
+Validation,7500,234,5459,2041,27.21
+Test,7500,235,5565,1935,25.8

@@ -1,0 +1,498 @@
+{
+  "dataset": "IMDB Spoiler Dataset (rmisra/imdb-spoiler-dataset) — hasil notebook 01",
+  "target": "is_spoiler",
+  "random_seed": 42,
+  "n_rows": {
+    "train": 35000,
+    "val": 7500,
+    "test": 7500
+  },
+  "label_distribution": {
+    "train": {
+      "spoiler": 9176,
+      "non_spoiler": 25824
+    },
+    "val": {
+      "spoiler": 2041,
+      "non_spoiler": 5459
+    },
+    "test": {
+      "spoiler": 1935,
+      "non_spoiler": 5565
+    }
+  },
+  "input_fingerprints": {
+    "train": "8a8cdf10d9d235839ec228881f64ecb9",
+    "val": "dd7d1e8eafbb1de59b8e168e0297119a",
+    "test": "7d08bd1dbaf48efb4842311570015292"
+  },
+  "methods": [
+    "bow",
+    "tfidf"
+  ],
+  "preprocessing_variants": [
+    "basic",
+    "stopword",
+    "stem",
+    "lemma"
+  ],
+  "main_text_column": "text_lemma",
+  "vectorizer_params": {
+    "bow": {
+      "max_features": 50000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "binary": false,
+      "dtype": "int32"
+    },
+    "tfidf": {
+      "max_features": 50000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "use_idf": true,
+      "smooth_idf": true,
+      "sublinear_tf": false,
+      "norm": "l2",
+      "dtype": "float32"
+    }
+  },
+  "scenarios": [
+    {
+      "scenario": "basic_bow",
+      "preprocessing": "basic",
+      "method": "bow",
+      "text_column": "text_basic",
+      "vocab_size": 50000,
+      "n_unigram": 13195,
+      "n_bigram": 36805,
+      "n_fit_docs": 35000,
+      "fit_sec": 22.566,
+      "vocab_hash": "430ea048bfaac6048dd4d6f60f05b5f2",
+      "n_features": 50000,
+      "transform_sec": {
+        "val": 2.614,
+        "test": 2.533
+      },
+      "stats": {
+        "train": {
+          "rows": 35000,
+          "cols": 50000,
+          "nnz": 9475515,
+          "sparsity_pct": 99.4585,
+          "avg_active_features": 270.73,
+          "value_mean": 1.35035,
+          "value_max": 61.0,
+          "memory_mb": 72.43
+        },
+        "val": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 2035877,
+          "sparsity_pct": 99.4571,
+          "avg_active_features": 271.45,
+          "value_mean": 1.352211,
+          "value_max": 51.0,
+          "memory_mb": 15.56
+        },
+        "test": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1960238,
+          "sparsity_pct": 99.4773,
+          "avg_active_features": 261.37,
+          "value_mean": 1.346208,
+          "value_max": 54.0,
+          "memory_mb": 14.98
+        }
+      },
+      "output_dir": "data/features/experiments/basic_bow",
+      "vectorizer_path": "models/vectorizers/experiments/basic_bow.joblib"
+    },
+    {
+      "scenario": "basic_tfidf",
+      "preprocessing": "basic",
+      "method": "tfidf",
+      "text_column": "text_basic",
+      "vocab_size": 50000,
+      "n_unigram": 13195,
+      "n_bigram": 36805,
+      "n_fit_docs": 35000,
+      "fit_sec": 19.171,
+      "vocab_hash": "430ea048bfaac6048dd4d6f60f05b5f2",
+      "n_features": 50000,
+      "transform_sec": {
+        "val": 2.585,
+        "test": 2.521
+      },
+      "stats": {
+        "train": {
+          "rows": 35000,
+          "cols": 50000,
+          "nnz": 9475515,
+          "sparsity_pct": 99.4585,
+          "avg_active_features": 270.73,
+          "value_mean": 0.05161,
+          "value_max": 0.937575,
+          "memory_mb": 72.43
+        },
+        "val": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 2035877,
+          "sparsity_pct": 99.4571,
+          "avg_active_features": 271.45,
+          "value_mean": 0.05179,
+          "value_max": 0.996216,
+          "memory_mb": 15.56
+        },
+        "test": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1960238,
+          "sparsity_pct": 99.4773,
+          "avg_active_features": 261.37,
+          "value_mean": 0.052829,
+          "value_max": 0.846405,
+          "memory_mb": 14.98
+        }
+      },
+      "output_dir": "data/features/experiments/basic_tfidf",
+      "vectorizer_path": "models/vectorizers/experiments/basic_tfidf.joblib"
+    },
+    {
+      "scenario": "stopword_bow",
+      "preprocessing": "stopword",
+      "method": "bow",
+      "text_column": "text_stopword",
+      "vocab_size": 50000,
+      "n_unigram": 18407,
+      "n_bigram": 31593,
+      "n_fit_docs": 35000,
+      "fit_sec": 16.043,
+      "vocab_hash": "bf25ab1836f818e918cb610a94641eaa",
+      "n_features": 50000,
+      "transform_sec": {
+        "val": 1.543,
+        "test": 1.437
+      },
+      "stats": {
+        "train": {
+          "rows": 35000,
+          "cols": 50000,
+          "nnz": 5054143,
+          "sparsity_pct": 99.7112,
+          "avg_active_features": 144.4,
+          "value_mean": 1.228071,
+          "value_max": 40.0,
+          "memory_mb": 38.69
+        },
+        "val": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1077652,
+          "sparsity_pct": 99.7126,
+          "avg_active_features": 143.69,
+          "value_mean": 1.228396,
+          "value_max": 40.0,
+          "memory_mb": 8.25
+        },
+        "test": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1033175,
+          "sparsity_pct": 99.7245,
+          "avg_active_features": 137.76,
+          "value_mean": 1.223374,
+          "value_max": 30.0,
+          "memory_mb": 7.91
+        }
+      },
+      "output_dir": "data/features/experiments/stopword_bow",
+      "vectorizer_path": "models/vectorizers/experiments/stopword_bow.joblib"
+    },
+    {
+      "scenario": "stopword_tfidf",
+      "preprocessing": "stopword",
+      "method": "tfidf",
+      "text_column": "text_stopword",
+      "vocab_size": 50000,
+      "n_unigram": 18407,
+      "n_bigram": 31593,
+      "n_fit_docs": 35000,
+      "fit_sec": 16.236,
+      "vocab_hash": "bf25ab1836f818e918cb610a94641eaa",
+      "n_features": 50000,
+      "transform_sec": {
+        "val": 1.465,
+        "test": 1.425
+      },
+      "stats": {
+        "train": {
+          "rows": 35000,
+          "cols": 50000,
+          "nnz": 5054143,
+          "sparsity_pct": 99.7112,
+          "avg_active_features": 144.4,
+          "value_mean": 0.070306,
+          "value_max": 0.977605,
+          "memory_mb": 38.69
+        },
+        "val": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1077652,
+          "sparsity_pct": 99.7126,
+          "avg_active_features": 143.69,
+          "value_mean": 0.070712,
+          "value_max": 0.994975,
+          "memory_mb": 8.25
+        },
+        "test": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1033175,
+          "sparsity_pct": 99.7245,
+          "avg_active_features": 137.76,
+          "value_mean": 0.072332,
+          "value_max": 0.865741,
+          "memory_mb": 7.91
+        }
+      },
+      "output_dir": "data/features/experiments/stopword_tfidf",
+      "vectorizer_path": "models/vectorizers/experiments/stopword_tfidf.joblib"
+    },
+    {
+      "scenario": "stem_bow",
+      "preprocessing": "stem",
+      "method": "bow",
+      "text_column": "text_stem",
+      "vocab_size": 50000,
+      "n_unigram": 12726,
+      "n_bigram": 37274,
+      "n_fit_docs": 35000,
+      "fit_sec": 14.327,
+      "vocab_hash": "03f9d753449dc0959ac2f3d1545d20b7",
+      "n_features": 50000,
+      "transform_sec": {
+        "val": 1.436,
+        "test": 1.414
+      },
+      "stats": {
+        "train": {
+          "rows": 35000,
+          "cols": 50000,
+          "nnz": 5260307,
+          "sparsity_pct": 99.6994,
+          "avg_active_features": 150.29,
+          "value_mean": 1.254473,
+          "value_max": 43.0,
+          "memory_mb": 40.27
+        },
+        "val": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1122676,
+          "sparsity_pct": 99.7006,
+          "avg_active_features": 149.69,
+          "value_mean": 1.255386,
+          "value_max": 44.0,
+          "memory_mb": 8.59
+        },
+        "test": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1076465,
+          "sparsity_pct": 99.7129,
+          "avg_active_features": 143.53,
+          "value_mean": 1.25054,
+          "value_max": 34.0,
+          "memory_mb": 8.24
+        }
+      },
+      "output_dir": "data/features/experiments/stem_bow",
+      "vectorizer_path": "models/vectorizers/experiments/stem_bow.joblib"
+    },
+    {
+      "scenario": "stem_tfidf",
+      "preprocessing": "stem",
+      "method": "tfidf",
+      "text_column": "text_stem",
+      "vocab_size": 50000,
+      "n_unigram": 12726,
+      "n_bigram": 37274,
+      "n_fit_docs": 35000,
+      "fit_sec": 13.902,
+      "vocab_hash": "03f9d753449dc0959ac2f3d1545d20b7",
+      "n_features": 50000,
+      "transform_sec": {
+        "val": 1.415,
+        "test": 1.407
+      },
+      "stats": {
+        "train": {
+          "rows": 35000,
+          "cols": 50000,
+          "nnz": 5260307,
+          "sparsity_pct": 99.6994,
+          "avg_active_features": 150.29,
+          "value_mean": 0.068506,
+          "value_max": 1.0,
+          "memory_mb": 40.27
+        },
+        "val": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1122676,
+          "sparsity_pct": 99.7006,
+          "avg_active_features": 149.69,
+          "value_mean": 0.068833,
+          "value_max": 0.995295,
+          "memory_mb": 8.59
+        },
+        "test": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1076465,
+          "sparsity_pct": 99.7129,
+          "avg_active_features": 143.53,
+          "value_mean": 0.070422,
+          "value_max": 0.863993,
+          "memory_mb": 8.24
+        }
+      },
+      "output_dir": "data/features/experiments/stem_tfidf",
+      "vectorizer_path": "models/vectorizers/experiments/stem_tfidf.joblib"
+    },
+    {
+      "scenario": "lemma_bow",
+      "preprocessing": "lemma",
+      "method": "bow",
+      "text_column": "text_lemma",
+      "vocab_size": 50000,
+      "n_unigram": 14894,
+      "n_bigram": 35106,
+      "n_fit_docs": 35000,
+      "fit_sec": 15.107,
+      "vocab_hash": "125be2129ec8f7b3382c49623ace89f6",
+      "n_features": 50000,
+      "transform_sec": {
+        "val": 1.498,
+        "test": 1.521
+      },
+      "stats": {
+        "train": {
+          "rows": 35000,
+          "cols": 50000,
+          "nnz": 5179900,
+          "sparsity_pct": 99.704,
+          "avg_active_features": 148.0,
+          "value_mean": 1.256804,
+          "value_max": 43.0,
+          "memory_mb": 39.65
+        },
+        "val": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1105493,
+          "sparsity_pct": 99.7052,
+          "avg_active_features": 147.4,
+          "value_mean": 1.257813,
+          "value_max": 44.0,
+          "memory_mb": 8.46
+        },
+        "test": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1060032,
+          "sparsity_pct": 99.7173,
+          "avg_active_features": 141.34,
+          "value_mean": 1.252795,
+          "value_max": 34.0,
+          "memory_mb": 8.12
+        }
+      },
+      "output_dir": "data/features/bow",
+      "vectorizer_path": "models/vectorizers/bow_vectorizer.joblib"
+    },
+    {
+      "scenario": "lemma_tfidf",
+      "preprocessing": "lemma",
+      "method": "tfidf",
+      "text_column": "text_lemma",
+      "vocab_size": 50000,
+      "n_unigram": 14894,
+      "n_bigram": 35106,
+      "n_fit_docs": 35000,
+      "fit_sec": 15.371,
+      "vocab_hash": "125be2129ec8f7b3382c49623ace89f6",
+      "n_features": 50000,
+      "transform_sec": {
+        "val": 1.513,
+        "test": 1.536
+      },
+      "stats": {
+        "train": {
+          "rows": 35000,
+          "cols": 50000,
+          "nnz": 5179900,
+          "sparsity_pct": 99.704,
+          "avg_active_features": 148.0,
+          "value_mean": 0.069182,
+          "value_max": 0.976446,
+          "memory_mb": 39.65
+        },
+        "val": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1105493,
+          "sparsity_pct": 99.7052,
+          "avg_active_features": 147.4,
+          "value_mean": 0.069531,
+          "value_max": 0.793304,
+          "memory_mb": 8.46
+        },
+        "test": {
+          "rows": 7500,
+          "cols": 50000,
+          "nnz": 1060032,
+          "sparsity_pct": 99.7173,
+          "avg_active_features": 141.34,
+          "value_mean": 0.071136,
+          "value_max": 0.86161,
+          "memory_mb": 8.12
+        }
+      },
+      "output_dir": "data/features/tfidf",
+      "vectorizer_path": "models/vectorizers/tfidf_vectorizer.joblib"
+    }
+  ],
+  "main_outputs": {
+    "bow": {
+      "features": "data/features/bow",
+      "vectorizer": "models/vectorizers/bow_vectorizer.joblib"
+    },
+    "tfidf": {
+      "features": "data/features/tfidf",
+      "vectorizer": "models/vectorizers/tfidf_vectorizer.joblib"
+    }
+  },
+  "validation": {
+    "anti_leakage": "PASS",
+    "n_checks": 76,
+    "output_files": "PASS",
+    "module_parity": "SKIPPED (modul tidak ditemukan)"
+  },
+  "environment": {
+    "colab": false,
+    "scikit_learn": "1.7.2",
+    "python": "3.10.21"
+  }
+}

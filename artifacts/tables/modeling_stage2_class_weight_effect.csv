@@ -1,0 +1,5 @@
+Algoritma,class_weight,C_terbaik,F1,PR_AUC,Precision,Recall,Pred_Spoiler_Pct
+Logistic Regression,None,10.0,0.4211,0.5013,0.5368,0.3464,17.56
+Logistic Regression,balanced,0.3,0.5446,0.5415,0.4753,0.6374,36.4933
+Linear SVM,None,1.0,0.4256,0.4887,0.5295,0.3557,18.28
+Linear SVM,balanced,0.03,0.5363,0.5384,0.4671,0.6296,36.68

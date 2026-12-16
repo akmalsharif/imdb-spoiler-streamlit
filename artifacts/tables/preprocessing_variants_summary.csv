@@ -1,0 +1,5 @@
+Variant,Vocab_Size_Train,Vocab_Reduction_Pct,Mean_Tokens,Median_Tokens,Runtime_Sec_50k
+basic,75685,0.0,267.55,195.0,6.5
+stopword,75525,0.21,140.63,102.0,1.9
+stem,49493,34.61,140.63,102.0,13.39
+lemma,65177,13.88,140.23,101.0,85.56

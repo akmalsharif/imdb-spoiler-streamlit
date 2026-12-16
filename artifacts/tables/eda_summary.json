@@ -1,0 +1,57 @@
+{
+  "total_records": 573913,
+  "non_spoiler_count": 422989,
+  "non_spoiler_pct": 73.7026,
+  "spoiler_count": 150924,
+  "spoiler_pct": 26.2974,
+  "imbalance_ratio": 2.8027,
+  "exact_text_groups": 429,
+  "exact_text_excess": 528,
+  "conflict_groups": 78,
+  "conflict_rows": 200,
+  "unique_movies": 1572,
+  "unique_users": 263407,
+  "clean_rule_a": 573385,
+  "clean_rule_b": 573307,
+  "word_count": {
+    "overall": {
+      "Group": "Overall",
+      "Count": 573913,
+      "Mean": 258.84,
+      "Std": 195.3,
+      "Min": 1,
+      "P25": 131.0,
+      "Median": 189.0,
+      "P75": 321.0,
+      "P95": 695.0,
+      "P99": 960.0,
+      "Max": 2675
+    },
+    "non_spoiler": {
+      "Group": "Non-Spoiler",
+      "Count": 422989,
+      "Mean": 231.8,
+      "Std": 176.69,
+      "Min": 1,
+      "P25": 124.0,
+      "Median": 170.0,
+      "P75": 279.0,
+      "P95": 618.0,
+      "P99": 921.0,
+      "Max": 2675
+    },
+    "spoiler": {
+      "Group": "Spoiler",
+      "Count": 150924,
+      "Mean": 334.65,
+      "Std": 223.06,
+      "Min": 1,
+      "P25": 166.0,
+      "Median": 260.0,
+      "P75": 435.0,
+      "P95": 842.0,
+      "P99": 979.0,
+      "Max": 2562
+    }
+  }
+}

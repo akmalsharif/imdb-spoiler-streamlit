@@ -1,0 +1,3 @@
+Label,is_spoiler,Count,Percentage,Spoiler_Keyword_Pct
+Non-Spoiler,False,422989,73.7,1.75
+Spoiler,True,150924,26.3,12.58

@@ -1,0 +1,8 @@
+Model,Jenis_Skor,Threshold_Default,Threshold_Tuned,F1_Val_Default,F1_Val_Tuned
+Multinomial NB,proba,0.5,0.4453,0.5121,0.5146
+Complement NB,proba,0.5,0.5,0.5286,0.5294
+Logistic Regression ★,proba,0.5,0.4695,0.5446,0.5467
+Linear SVM,decision,0.0,-0.0246,0.5363,0.5378
+Baseline: Selalu Spoiler,proba,0.0,0.0,0.4278,
+Baseline: Mayoritas,proba,0.5,0.5,0.0,
+Baseline: Acak Terstratifikasi,proba,0.5,0.5,0.2655,

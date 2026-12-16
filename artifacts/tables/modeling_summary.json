@@ -1,0 +1,265 @@
+{
+  "selection_metric": "F1",
+  "tiebreak_metric": "PR_AUC",
+  "random_seed": 42,
+  "n_train": 35000,
+  "n_val": 7500,
+  "train_spoiler_rate": 0.26217142857142856,
+  "stage1": {
+    "n_models": 32,
+    "base_params": {
+      "MNB": {
+        "alpha": 1.0,
+        "fit_prior": true
+      },
+      "CNB": {
+        "alpha": 1.0,
+        "norm": false
+      },
+      "LR": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "solver": "liblinear",
+        "max_iter": 2000,
+        "random_state": 42
+      },
+      "SVM": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 5000,
+        "random_state": 42
+      }
+    },
+    "best": {
+      "scenario": "lemma_tfidf",
+      "algorithm": "LR"
+    }
+  },
+  "stage2": {
+    "n_models": 50,
+    "grids": {
+      "MNB": {
+        "alpha": [
+          "0.01",
+          "0.03",
+          "0.1",
+          "0.3",
+          "1.0",
+          "3.0"
+        ],
+        "fit_prior": [
+          "True",
+          "False"
+        ]
+      },
+      "CNB": {
+        "alpha": [
+          "0.01",
+          "0.03",
+          "0.1",
+          "0.3",
+          "1.0",
+          "3.0"
+        ],
+        "norm": [
+          "False",
+          "True"
+        ]
+      },
+      "LR": {
+        "C": [
+          "0.01",
+          "0.03",
+          "0.1",
+          "0.3",
+          "1.0",
+          "3.0",
+          "10.0"
+        ],
+        "class_weight": [
+          "None",
+          "balanced"
+        ]
+      },
+      "SVM": {
+        "C": [
+          "0.003",
+          "0.01",
+          "0.03",
+          "0.1",
+          "0.3",
+          "1.0"
+        ],
+        "class_weight": [
+          "None",
+          "balanced"
+        ]
+      }
+    },
+    "tune_scenario": {
+      "MNB": "stem_bow",
+      "CNB": "basic_bow",
+      "LR": "lemma_tfidf",
+      "SVM": "basic_tfidf"
+    }
+  },
+  "best_per_algorithm": {
+    "MNB": {
+      "algorithm": "MNB",
+      "algorithm_name": "Multinomial NB",
+      "params": {
+        "alpha": 1.0,
+        "fit_prior": false
+      },
+      "full_params": {
+        "alpha": 1.0,
+        "class_prior": null,
+        "fit_prior": false,
+        "force_alpha": true
+      },
+      "feature_scenario": "stem_bow",
+      "preprocessing": "stem",
+      "feature_method": "bow",
+      "text_column": "text_stem",
+      "feature_dir": "data/features/experiments/stem_bow",
+      "vectorizer_path": "models/vectorizers/experiments/stem_bow.joblib",
+      "pipeline_path": "models/classifiers/MNB_best.joblib",
+      "score_kind": "proba",
+      "threshold_default": 0.5,
+      "val_metrics": {
+        "F1": 0.512058,
+        "PR_AUC": 0.497993,
+        "Precision": 0.474124,
+        "Recall": 0.55659,
+        "Balanced_Acc": 0.662889,
+        "F1_Macro": 0.653548,
+        "MCC": 0.310958,
+        "ROC_AUC": 0.698227,
+        "Accuracy": 0.711333
+      }
+    },
+    "CNB": {
+      "algorithm": "CNB",
+      "algorithm_name": "Complement NB",
+      "params": {
+        "alpha": 0.01,
+        "norm": true
+      },
+      "full_params": {
+        "alpha": 0.01,
+        "class_prior": null,
+        "fit_prior": true,
+        "force_alpha": true,
+        "norm": true
+      },
+      "feature_scenario": "basic_bow",
+      "preprocessing": "basic",
+      "feature_method": "bow",
+      "text_column": "text_basic",
+      "feature_dir": "data/features/experiments/basic_bow",
+      "vectorizer_path": "models/vectorizers/experiments/basic_bow.joblib",
+      "pipeline_path": "models/classifiers/CNB_best.joblib",
+      "score_kind": "proba",
+      "threshold_default": 0.5,
+      "val_metrics": {
+        "F1": 0.528595,
+        "PR_AUC": 0.512665,
+        "Precision": 0.462983,
+        "Recall": 0.615875,
+        "Balanced_Acc": 0.674396,
+        "F1_Macro": 0.654868,
+        "MCC": 0.323013,
+        "ROC_AUC": 0.715575,
+        "Accuracy": 0.701067
+      }
+    },
+    "LR": {
+      "algorithm": "LR",
+      "algorithm_name": "Logistic Regression",
+      "params": {
+        "C": 0.3,
+        "class_weight": "balanced"
+      },
+      "full_params": {
+        "C": 0.3,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 2000,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "liblinear",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "feature_scenario": "lemma_tfidf",
+      "preprocessing": "lemma",
+      "feature_method": "tfidf",
+      "text_column": "text_lemma",
+      "feature_dir": "data/features/tfidf",
+      "vectorizer_path": "models/vectorizers/tfidf_vectorizer.joblib",
+      "pipeline_path": "models/classifiers/LR_best.joblib",
+      "score_kind": "proba",
+      "threshold_default": 0.5,
+      "val_metrics": {
+        "F1": 0.544579,
+        "PR_AUC": 0.541506,
+        "Precision": 0.475338,
+        "Recall": 0.637433,
+        "Balanced_Acc": 0.68719,
+        "F1_Macro": 0.665853,
+        "MCC": 0.34611,
+        "ROC_AUC": 0.755893,
+        "Accuracy": 0.709867
+      }
+    },
+    "SVM": {
+      "algorithm": "SVM",
+      "algorithm_name": "Linear SVM",
+      "params": {
+        "C": 0.03,
+        "class_weight": "balanced"
+      },
+      "full_params": {
+        "C": 0.03,
+        "class_weight": "balanced",
+        "dual": "auto",
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 5000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 42,
+        "tol": 0.0001,
+        "verbose": 0
+      },
+      "feature_scenario": "basic_tfidf",
+      "preprocessing": "basic",
+      "feature_method": "tfidf",
+      "text_column": "text_basic",
+      "feature_dir": "data/features/experiments/basic_tfidf",
+      "vectorizer_path": "models/vectorizers/experiments/basic_tfidf.joblib",
+      "pipeline_path": "models/classifiers/SVM_best.joblib",
+      "score_kind": "decision",
+      "threshold_default": 0.0,
+      "val_metrics": {
+        "F1": 0.536311,
+        "PR_AUC": 0.538356,
+        "Precision": 0.467103,
+        "Recall": 0.629593,
+        "Balanced_Acc": 0.680523,
+        "F1_Macro": 0.659319,
+        "MCC": 0.333422,
+        "ROC_AUC": 0.749935,
+        "Accuracy": 0.703733
+      }
+    }
+  },
+  "final_algorithm": "LR"
+}

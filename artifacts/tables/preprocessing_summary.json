@@ -1,0 +1,75 @@
+{
+  "dedup_audit": {
+    "valid_raw": 573913,
+    "conflict_rows_removed": 200,
+    "dup_rows_removed": 406,
+    "clean_total_rule_b": 573307
+  },
+  "splits": [
+    {
+      "Split": "Train",
+      "Rows": 35000,
+      "Unique_Movies": 1093,
+      "Non_Spoiler": 25824,
+      "Spoiler": 9176,
+      "Spoiler_Pct": 26.22
+    },
+    {
+      "Split": "Validation",
+      "Rows": 7500,
+      "Unique_Movies": 234,
+      "Non_Spoiler": 5459,
+      "Spoiler": 2041,
+      "Spoiler_Pct": 27.21
+    },
+    {
+      "Split": "Test",
+      "Rows": 7500,
+      "Unique_Movies": 235,
+      "Non_Spoiler": 5565,
+      "Spoiler": 1935,
+      "Spoiler_Pct": 25.8
+    }
+  ],
+  "movie_id_overlap": 0,
+  "empty_after_preprocessing": {
+    "basic": 0,
+    "stopword": 0,
+    "stem": 0,
+    "lemma": 0
+  },
+  "variants_train": [
+    {
+      "Variant": "basic",
+      "Vocab_Size_Train": 75685,
+      "Vocab_Reduction_Pct": 0.0,
+      "Mean_Tokens": 267.55,
+      "Median_Tokens": 195.0,
+      "Runtime_Sec_50k": 6.5
+    },
+    {
+      "Variant": "stopword",
+      "Vocab_Size_Train": 75525,
+      "Vocab_Reduction_Pct": 0.21,
+      "Mean_Tokens": 140.63,
+      "Median_Tokens": 102.0,
+      "Runtime_Sec_50k": 1.9
+    },
+    {
+      "Variant": "stem",
+      "Vocab_Size_Train": 49493,
+      "Vocab_Reduction_Pct": 34.61,
+      "Mean_Tokens": 140.63,
+      "Median_Tokens": 102.0,
+      "Runtime_Sec_50k": 13.39
+    },
+    {
+      "Variant": "lemma",
+      "Vocab_Size_Train": 65177,
+      "Vocab_Reduction_Pct": 13.88,
+      "Mean_Tokens": 140.23,
+      "Median_Tokens": 101.0,
+      "Runtime_Sec_50k": 85.56
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+Skenario,Pemeriksaan,Status,Detail
+basic_bow,Fit hanya pada Train,PASS,"fit_split_=train, n_fit_docs_=35000"
+basic_bow,Vocabulary berasal dari Train,PASS,"df_train min=5, max=33026"
+basic_bow,Jumlah fitur sama (Train/Val/Test),PASS,"{'train': 50000, 'val': 50000, 'test': 50000}"
+basic_bow,Val = transform() saja,PASS,300 dokumen pertama
+basic_bow,Test = transform() saja,PASS,300 dokumen pertama
+basic_bow,Baris matriks = jumlah label,PASS,"{'train': 35000, 'val': 7500, 'test': 7500}"
+basic_bow,Urutan row_id sesuai dataset,PASS,row_id == 0..n-1
+basic_bow,Label & distribusi tidak berubah,PASS,"{'train': 9176, 'val': 2041, 'test': 1935}"
+basic_bow,Data input tidak berubah urutan,PASS,fingerprint
+basic_tfidf,Fit hanya pada Train,PASS,"fit_split_=train, n_fit_docs_=35000"
+basic_tfidf,Vocabulary berasal dari Train,PASS,"df_train min=5, max=33026"
+basic_tfidf,Jumlah fitur sama (Train/Val/Test),PASS,"{'train': 50000, 'val': 50000, 'test': 50000}"
+basic_tfidf,IDF dihitung dari Train,PASS,idf_ vs ln((1+n)/(1+df_train))+1
+basic_tfidf,Val = transform() saja,PASS,300 dokumen pertama
+basic_tfidf,Test = transform() saja,PASS,300 dokumen pertama
+basic_tfidf,Baris matriks = jumlah label,PASS,"{'train': 35000, 'val': 7500, 'test': 7500}"
+basic_tfidf,Urutan row_id sesuai dataset,PASS,row_id == 0..n-1
+basic_tfidf,Label & distribusi tidak berubah,PASS,"{'train': 9176, 'val': 2041, 'test': 1935}"
+basic_tfidf,Data input tidak berubah urutan,PASS,fingerprint
+stopword_bow,Fit hanya pada Train,PASS,"fit_split_=train, n_fit_docs_=35000"
+stopword_bow,Vocabulary berasal dari Train,PASS,"df_train min=2, max=29253"
+stopword_bow,Jumlah fitur sama (Train/Val/Test),PASS,"{'train': 50000, 'val': 50000, 'test': 50000}"
+stopword_bow,Val = transform() saja,PASS,300 dokumen pertama
+stopword_bow,Test = transform() saja,PASS,300 dokumen pertama
+stopword_bow,Baris matriks = jumlah label,PASS,"{'train': 35000, 'val': 7500, 'test': 7500}"
+stopword_bow,Urutan row_id sesuai dataset,PASS,row_id == 0..n-1
+stopword_bow,Label & distribusi tidak berubah,PASS,"{'train': 9176, 'val': 2041, 'test': 1935}"
+stopword_bow,Data input tidak berubah urutan,PASS,fingerprint
+stopword_tfidf,Fit hanya pada Train,PASS,"fit_split_=train, n_fit_docs_=35000"
+stopword_tfidf,Vocabulary berasal dari Train,PASS,"df_train min=2, max=29253"
+stopword_tfidf,Jumlah fitur sama (Train/Val/Test),PASS,"{'train': 50000, 'val': 50000, 'test': 50000}"
+stopword_tfidf,IDF dihitung dari Train,PASS,idf_ vs ln((1+n)/(1+df_train))+1
+stopword_tfidf,Val = transform() saja,PASS,300 dokumen pertama
+stopword_tfidf,Test = transform() saja,PASS,300 dokumen pertama
+stopword_tfidf,Baris matriks = jumlah label,PASS,"{'train': 35000, 'val': 7500, 'test': 7500}"
+stopword_tfidf,Urutan row_id sesuai dataset,PASS,row_id == 0..n-1
+stopword_tfidf,Label & distribusi tidak berubah,PASS,"{'train': 9176, 'val': 2041, 'test': 1935}"
+stopword_tfidf,Data input tidak berubah urutan,PASS,fingerprint
+stem_bow,Fit hanya pada Train,PASS,"fit_split_=train, n_fit_docs_=35000"
+stem_bow,Vocabulary berasal dari Train,PASS,"df_train min=2, max=29257"
+stem_bow,Jumlah fitur sama (Train/Val/Test),PASS,"{'train': 50000, 'val': 50000, 'test': 50000}"
+stem_bow,Val = transform() saja,PASS,300 dokumen pertama
+stem_bow,Test = transform() saja,PASS,300 dokumen pertama
+stem_bow,Baris matriks = jumlah label,PASS,"{'train': 35000, 'val': 7500, 'test': 7500}"
+stem_bow,Urutan row_id sesuai dataset,PASS,row_id == 0..n-1
+stem_bow,Label & distribusi tidak berubah,PASS,"{'train': 9176, 'val': 2041, 'test': 1935}"
+stem_bow,Data input tidak berubah urutan,PASS,fingerprint
+stem_tfidf,Fit hanya pada Train,PASS,"fit_split_=train, n_fit_docs_=35000"
+stem_tfidf,Vocabulary berasal dari Train,PASS,"df_train min=2, max=29257"
+stem_tfidf,Jumlah fitur sama (Train/Val/Test),PASS,"{'train': 50000, 'val': 50000, 'test': 50000}"
+stem_tfidf,IDF dihitung dari Train,PASS,idf_ vs ln((1+n)/(1+df_train))+1
+stem_tfidf,Val = transform() saja,PASS,300 dokumen pertama
+stem_tfidf,Test = transform() saja,PASS,300 dokumen pertama
+stem_tfidf,Baris matriks = jumlah label,PASS,"{'train': 35000, 'val': 7500, 'test': 7500}"
+stem_tfidf,Urutan row_id sesuai dataset,PASS,row_id == 0..n-1
+stem_tfidf,Label & distribusi tidak berubah,PASS,"{'train': 9176, 'val': 2041, 'test': 1935}"
+stem_tfidf,Data input tidak berubah urutan,PASS,fingerprint
+lemma_bow,Fit hanya pada Train,PASS,"fit_split_=train, n_fit_docs_=35000"
+lemma_bow,Vocabulary berasal dari Train,PASS,"df_train min=2, max=29850"
+lemma_bow,Jumlah fitur sama (Train/Val/Test),PASS,"{'train': 50000, 'val': 50000, 'test': 50000}"
+lemma_bow,Val = transform() saja,PASS,300 dokumen pertama
+lemma_bow,Test = transform() saja,PASS,300 dokumen pertama
+lemma_bow,Baris matriks = jumlah label,PASS,"{'train': 35000, 'val': 7500, 'test': 7500}"
+lemma_bow,Urutan row_id sesuai dataset,PASS,row_id == 0..n-1
+lemma_bow,Label & distribusi tidak berubah,PASS,"{'train': 9176, 'val': 2041, 'test': 1935}"
+lemma_bow,Data input tidak berubah urutan,PASS,fingerprint
+lemma_tfidf,Fit hanya pada Train,PASS,"fit_split_=train, n_fit_docs_=35000"
+lemma_tfidf,Vocabulary berasal dari Train,PASS,"df_train min=2, max=29850"
+lemma_tfidf,Jumlah fitur sama (Train/Val/Test),PASS,"{'train': 50000, 'val': 50000, 'test': 50000}"
+lemma_tfidf,IDF dihitung dari Train,PASS,idf_ vs ln((1+n)/(1+df_train))+1
+lemma_tfidf,Val = transform() saja,PASS,300 dokumen pertama
+lemma_tfidf,Test = transform() saja,PASS,300 dokumen pertama
+lemma_tfidf,Baris matriks = jumlah label,PASS,"{'train': 35000, 'val': 7500, 'test': 7500}"
+lemma_tfidf,Urutan row_id sesuai dataset,PASS,row_id == 0..n-1
+lemma_tfidf,Label & distribusi tidak berubah,PASS,"{'train': 9176, 'val': 2041, 'test': 1935}"
+lemma_tfidf,Data input tidak berubah urutan,PASS,fingerprint

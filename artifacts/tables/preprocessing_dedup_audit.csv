@@ -1,0 +1,5 @@
+Tahap,Jumlah,Keterangan
+Record valid awal,573913,review_text non-kosong & target boolean valid
+Dihapus: conflicting labels,-200,Seluruh baris dari 78 grup teks berlabel True & False
+Dihapus: duplicate review_text,-406,Salinan duplikat sisanya (keep='first')
+Total bersih Aturan B,573307,Memenuhi syarat dosen >= 5.000 (114.7x)

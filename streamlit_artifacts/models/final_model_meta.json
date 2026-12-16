@@ -1,0 +1,111 @@
+{
+  "algorithm": "LR",
+  "algorithm_name": "Logistic Regression",
+  "params": {
+    "C": 0.3,
+    "class_weight": "balanced"
+  },
+  "full_params": {
+    "C": 0.3,
+    "class_weight": "balanced",
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 2000,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "liblinear",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "feature_scenario": "lemma_tfidf",
+  "preprocessing": "lemma",
+  "feature_method": "tfidf",
+  "text_column": "text_lemma",
+  "feature_dir": "data/features/tfidf",
+  "vectorizer_path": "models/vectorizers/tfidf_vectorizer.joblib",
+  "pipeline_path": "models/final_model.joblib",
+  "score_kind": "proba",
+  "threshold_default": 0.5,
+  "val_metrics": {
+    "F1": 0.544579,
+    "PR_AUC": 0.541506,
+    "Precision": 0.475338,
+    "Recall": 0.637433,
+    "Balanced_Acc": 0.68719,
+    "F1_Macro": 0.665853,
+    "MCC": 0.34611,
+    "ROC_AUC": 0.755893,
+    "Accuracy": 0.709867
+  },
+  "trained_on": "train",
+  "n_train": 35000,
+  "selection": "F1 Validation (tie-breaker PR_AUC)",
+  "label_map": {
+    "0": "Non-Spoiler",
+    "1": "Spoiler"
+  },
+  "sklearn_version": "1.7.2",
+  "created": "2026-12-17T03:44:03",
+  "threshold_tuned": 0.4695205736151425,
+  "threshold_selected_on": "validation (max F1)",
+  "test_metrics_tuned": {
+    "F1": 0.517666,
+    "PR_AUC": 0.530011,
+    "Precision": 0.420238,
+    "Recall": 0.673902,
+    "Balanced_Acc": 0.675316,
+    "F1_Macro": 0.636869,
+    "MCC": 0.311498,
+    "ROC_AUC": 0.744969,
+    "Accuracy": 0.676,
+    "Pred_Spoiler_Pct": 41.373333
+  },
+  "test_metrics_default": {
+    "F1": 0.520806,
+    "PR_AUC": 0.530011,
+    "Precision": 0.451919,
+    "Recall": 0.61447,
+    "Balanced_Acc": 0.677675,
+    "F1_Macro": 0.655553,
+    "MCC": 0.325799,
+    "ROC_AUC": 0.744969,
+    "Accuracy": 0.708267,
+    "Pred_Spoiler_Pct": 35.08
+  },
+  "test_bootstrap_ci95": {
+    "F1": [
+      0.5015,
+      0.5343
+    ],
+    "Precision": [
+      0.4036,
+      0.4381
+    ],
+    "Recall": [
+      0.6544,
+      0.6943
+    ],
+    "Balanced_Acc": [
+      0.6634,
+      0.6876
+    ],
+    "MCC": [
+      0.2907,
+      0.3334
+    ],
+    "ROC_AUC": [
+      0.7324,
+      0.7573
+    ],
+    "PR_AUC": [
+      0.5077,
+      0.5535
+    ]
+  },
+  "evaluated": "2026-12-17T03:44:20"
+}

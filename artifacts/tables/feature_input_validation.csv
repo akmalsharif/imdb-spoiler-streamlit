@@ -1,0 +1,4 @@
+Split,Rows,Non_Spoiler,Spoiler,Spoiler_Pct,Missing_Text_Total,Empty_Text_Lemma,Label_Valid_0_1,Row_ID_Range,Review_Overlap_With_Train,Fingerprint
+train,35000,25824,9176,26.22,0,0,True,0..34999,0,8a8cdf10d9d235839ec228881f64ecb9
+val,7500,5459,2041,27.21,0,0,True,0..7499,0,dd7d1e8eafbb1de59b8e168e0297119a
+test,7500,5565,1935,25.8,0,0,True,0..7499,0,7d08bd1dbaf48efb4842311570015292

@@ -1,0 +1,9 @@
+Nama,Preprocessing,Metode,Jumlah_Fitur,NNZ_Train,Sparsity_Train_Pct,Avg_Fitur_Aktif_per_Dok,Mean_Nilai_NonZero,Max_Nilai,Memori_Train_MB,Sparsity_Val_Pct,Sparsity_Test_Pct,Vocab_Sama_dgn_Pasangan
+basic_bow,Basic,BoW,50000,9475515,99.4585,270.73,1.35035,61.0,72.43,99.4571,99.4773,True
+basic_tfidf,Basic,TF-IDF,50000,9475515,99.4585,270.73,0.05161,0.937575,72.43,99.4571,99.4773,True
+stopword_bow,Stopword,BoW,50000,5054143,99.7112,144.4,1.228071,40.0,38.69,99.7126,99.7245,True
+stopword_tfidf,Stopword,TF-IDF,50000,5054143,99.7112,144.4,0.070306,0.977605,38.69,99.7126,99.7245,True
+stem_bow,Stemming,BoW,50000,5260307,99.6994,150.29,1.254473,43.0,40.27,99.7006,99.7129,True
+stem_tfidf,Stemming,TF-IDF,50000,5260307,99.6994,150.29,0.068506,1.0,40.27,99.7006,99.7129,True
+lemma_bow,Lemmatization,BoW,50000,5179900,99.704,148.0,1.256804,43.0,39.65,99.7052,99.7173,True
+lemma_tfidf,Lemmatization,TF-IDF,50000,5179900,99.704,148.0,0.069182,0.976446,39.65,99.7052,99.7173,True

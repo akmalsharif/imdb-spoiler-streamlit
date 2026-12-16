@@ -1,0 +1,9 @@
+Skenario,Nama,Preprocessing,Feature_Extraction,Vocabulary,Unigram,Bigram,Jumlah_Fitur,Dokumen_Train,Shape_Train,Shape_Val,Shape_Test,Fit_Train_Sec,Transform_Val_Sec,Transform_Test_Sec,Output_Dir
+1,basic_bow,Basic,BoW,50000,13195,36805,50000,35000,35000 x 50000,7500 x 50000,7500 x 50000,22.566,2.614,2.533,data/features/experiments/basic_bow
+2,basic_tfidf,Basic,TF-IDF,50000,13195,36805,50000,35000,35000 x 50000,7500 x 50000,7500 x 50000,19.171,2.585,2.521,data/features/experiments/basic_tfidf
+3,stopword_bow,Stopword,BoW,50000,18407,31593,50000,35000,35000 x 50000,7500 x 50000,7500 x 50000,16.043,1.543,1.437,data/features/experiments/stopword_bow
+4,stopword_tfidf,Stopword,TF-IDF,50000,18407,31593,50000,35000,35000 x 50000,7500 x 50000,7500 x 50000,16.236,1.465,1.425,data/features/experiments/stopword_tfidf
+5,stem_bow,Stemming,BoW,50000,12726,37274,50000,35000,35000 x 50000,7500 x 50000,7500 x 50000,14.327,1.436,1.414,data/features/experiments/stem_bow
+6,stem_tfidf,Stemming,TF-IDF,50000,12726,37274,50000,35000,35000 x 50000,7500 x 50000,7500 x 50000,13.902,1.415,1.407,data/features/experiments/stem_tfidf
+7,lemma_bow,Lemmatization,BoW,50000,14894,35106,50000,35000,35000 x 50000,7500 x 50000,7500 x 50000,15.107,1.498,1.521,data/features/bow
+8,lemma_tfidf,Lemmatization,TF-IDF,50000,14894,35106,50000,35000,35000 x 50000,7500 x 50000,7500 x 50000,15.371,1.513,1.536,data/features/tfidf

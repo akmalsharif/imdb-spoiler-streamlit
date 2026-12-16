@@ -1,0 +1,458 @@
+{
+  "final_model": {
+    "algorithm": "LR",
+    "feature_scenario": "lemma_tfidf",
+    "params": {
+      "C": 0.3,
+      "class_weight": "balanced"
+    },
+    "threshold_default": 0.5,
+    "threshold_tuned": 0.4695205736151425
+  },
+  "test_prevalence": 0.258,
+  "n_test": 7500,
+  "test_metrics": [
+    {
+      "Model": "Multinomial NB",
+      "Kelompok": "Model",
+      "Threshold": "Default",
+      "Nilai_Threshold": 0.5,
+      "F1": 0.48268,
+      "PR_AUC": 0.486094,
+      "Precision": 0.433993,
+      "Recall": 0.543669,
+      "Balanced_Acc": 0.648564,
+      "F1_Macro": 0.635382,
+      "MCC": 0.277965,
+      "ROC_AUC": 0.687114,
+      "Accuracy": 0.699333,
+      "Pred_Spoiler_Pct": 32.32
+    },
+    {
+      "Model": "Multinomial NB",
+      "Kelompok": "Model",
+      "Threshold": "Tuned (Val)",
+      "Nilai_Threshold": 0.4453,
+      "F1": 0.485817,
+      "PR_AUC": 0.486094,
+      "Precision": 0.430395,
+      "Recall": 0.557623,
+      "Balanced_Acc": 0.650509,
+      "F1_Macro": 0.634744,
+      "MCC": 0.279196,
+      "ROC_AUC": 0.687114,
+      "Accuracy": 0.695467,
+      "Pred_Spoiler_Pct": 33.426667
+    },
+    {
+      "Model": "Complement NB",
+      "Kelompok": "Model",
+      "Threshold": "Default",
+      "Nilai_Threshold": 0.5,
+      "F1": 0.502355,
+      "PR_AUC": 0.504882,
+      "Precision": 0.428885,
+      "Recall": 0.606202,
+      "Balanced_Acc": 0.662759,
+      "F1_Macro": 0.63869,
+      "MCC": 0.295896,
+      "ROC_AUC": 0.706745,
+      "Accuracy": 0.690133,
+      "Pred_Spoiler_Pct": 36.466667
+    },
+    {
+      "Model": "Complement NB",
+      "Kelompok": "Model",
+      "Threshold": "Tuned (Val)",
+      "Nilai_Threshold": 0.5,
+      "F1": 0.503433,
+      "PR_AUC": 0.504882,
+      "Precision": 0.430459,
+      "Recall": 0.606202,
+      "Balanced_Acc": 0.663658,
+      "F1_Macro": 0.639821,
+      "MCC": 0.297762,
+      "ROC_AUC": 0.706745,
+      "Accuracy": 0.691467,
+      "Pred_Spoiler_Pct": 36.333333
+    },
+    {
+      "Model": "Logistic Regression ★",
+      "Kelompok": "Model",
+      "Threshold": "Default",
+      "Nilai_Threshold": 0.5,
+      "F1": 0.520806,
+      "PR_AUC": 0.530011,
+      "Precision": 0.451919,
+      "Recall": 0.61447,
+      "Balanced_Acc": 0.677675,
+      "F1_Macro": 0.655553,
+      "MCC": 0.325799,
+      "ROC_AUC": 0.744969,
+      "Accuracy": 0.708267,
+      "Pred_Spoiler_Pct": 35.08
+    },
+    {
+      "Model": "Logistic Regression ★",
+      "Kelompok": "Model",
+      "Threshold": "Tuned (Val)",
+      "Nilai_Threshold": 0.4695,
+      "F1": 0.517666,
+      "PR_AUC": 0.530011,
+      "Precision": 0.420238,
+      "Recall": 0.673902,
+      "Balanced_Acc": 0.675316,
+      "F1_Macro": 0.636869,
+      "MCC": 0.311498,
+      "ROC_AUC": 0.744969,
+      "Accuracy": 0.676,
+      "Pred_Spoiler_Pct": 41.373333
+    },
+    {
+      "Model": "Linear SVM",
+      "Kelompok": "Model",
+      "Threshold": "Default",
+      "Nilai_Threshold": 0.0,
+      "F1": 0.512422,
+      "PR_AUC": 0.525343,
+      "Precision": 0.448892,
+      "Recall": 0.596899,
+      "Balanced_Acc": 0.671046,
+      "F1_Macro": 0.651465,
+      "MCC": 0.315286,
+      "ROC_AUC": 0.741014,
+      "Accuracy": 0.706933,
+      "Pred_Spoiler_Pct": 34.306667
+    },
+    {
+      "Model": "Linear SVM",
+      "Kelompok": "Model",
+      "Threshold": "Tuned (Val)",
+      "Nilai_Threshold": -0.0246,
+      "F1": 0.512484,
+      "PR_AUC": 0.525343,
+      "Precision": 0.433895,
+      "Recall": 0.62584,
+      "Balanced_Acc": 0.670961,
+      "F1_Macro": 0.644114,
+      "MCC": 0.309497,
+      "ROC_AUC": 0.741014,
+      "Accuracy": 0.6928,
+      "Pred_Spoiler_Pct": 37.213333
+    },
+    {
+      "Model": "Baseline: Selalu Spoiler",
+      "Kelompok": "Baseline",
+      "Threshold": "Default",
+      "Nilai_Threshold": 0.0,
+      "F1": 0.410175,
+      "PR_AUC": 0.258,
+      "Precision": 0.258,
+      "Recall": 1.0,
+      "Balanced_Acc": 0.5,
+      "F1_Macro": 0.205087,
+      "MCC": 0.0,
+      "ROC_AUC": 0.5,
+      "Accuracy": 0.258,
+      "Pred_Spoiler_Pct": 100.0
+    },
+    {
+      "Model": "Baseline: Mayoritas",
+      "Kelompok": "Baseline",
+      "Threshold": "Default",
+      "Nilai_Threshold": 0.5,
+      "F1": 0.0,
+      "PR_AUC": 0.258,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "Balanced_Acc": 0.5,
+      "F1_Macro": 0.425947,
+      "MCC": 0.0,
+      "ROC_AUC": 0.5,
+      "Accuracy": 0.742,
+      "Pred_Spoiler_Pct": 0.0
+    },
+    {
+      "Model": "Baseline: Acak Terstratifikasi",
+      "Kelompok": "Baseline",
+      "Threshold": "Default",
+      "Nilai_Threshold": 0.5,
+      "F1": 0.253106,
+      "PR_AUC": 0.256863,
+      "Precision": 0.253499,
+      "Recall": 0.252713,
+      "Balanced_Acc": 0.496977,
+      "F1_Macro": 0.496973,
+      "MCC": -0.006053,
+      "ROC_AUC": 0.496977,
+      "Accuracy": 0.6152,
+      "Pred_Spoiler_Pct": 25.72
+    }
+  ],
+  "bootstrap_ci95": [
+    {
+      "Metrik": "F1",
+      "Estimasi_Test": 0.5177,
+      "CI95_Low": 0.5015,
+      "CI95_High": 0.5343,
+      "SE_Bootstrap": 0.0085
+    },
+    {
+      "Metrik": "Precision",
+      "Estimasi_Test": 0.4202,
+      "CI95_Low": 0.4036,
+      "CI95_High": 0.4381,
+      "SE_Bootstrap": 0.0089
+    },
+    {
+      "Metrik": "Recall",
+      "Estimasi_Test": 0.6739,
+      "CI95_Low": 0.6544,
+      "CI95_High": 0.6943,
+      "SE_Bootstrap": 0.0102
+    },
+    {
+      "Metrik": "Balanced_Acc",
+      "Estimasi_Test": 0.6753,
+      "CI95_Low": 0.6634,
+      "CI95_High": 0.6876,
+      "SE_Bootstrap": 0.0061
+    },
+    {
+      "Metrik": "MCC",
+      "Estimasi_Test": 0.3115,
+      "CI95_Low": 0.2907,
+      "CI95_High": 0.3334,
+      "SE_Bootstrap": 0.011
+    },
+    {
+      "Metrik": "ROC_AUC",
+      "Estimasi_Test": 0.745,
+      "CI95_Low": 0.7324,
+      "CI95_High": 0.7573,
+      "SE_Bootstrap": 0.0065
+    },
+    {
+      "Metrik": "PR_AUC",
+      "Estimasi_Test": 0.53,
+      "CI95_Low": 0.5077,
+      "CI95_High": 0.5535,
+      "SE_Bootstrap": 0.0118
+    }
+  ],
+  "mcnemar": [
+    {
+      "Pembanding": "Multinomial NB",
+      "b (final benar, pembanding salah)": 684,
+      "c (final salah, pembanding benar)": 830,
+      "Acc_Final": 0.676,
+      "Acc_Pembanding": 0.695467,
+      "p_value": 0.000192,
+      "p_Holm": 0.000384,
+      "Kesimpulan (α=0.05)": "Berbeda signifikan"
+    },
+    {
+      "Pembanding": "Complement NB",
+      "b (final benar, pembanding salah)": 688,
+      "c (final salah, pembanding benar)": 804,
+      "Acc_Final": 0.676,
+      "Acc_Pembanding": 0.691467,
+      "p_value": 0.002896,
+      "p_Holm": 0.002896,
+      "Kesimpulan (α=0.05)": "Berbeda signifikan"
+    },
+    {
+      "Pembanding": "Linear SVM",
+      "b (final benar, pembanding salah)": 442,
+      "c (final salah, pembanding benar)": 568,
+      "Acc_Final": 0.676,
+      "Acc_Pembanding": 0.6928,
+      "p_value": 8.2e-05,
+      "p_Holm": 0.000247,
+      "Kesimpulan (α=0.05)": "Berbeda signifikan"
+    }
+  ],
+  "learning_curve": [
+    {
+      "Fraksi": 0.1,
+      "N_Train": 3500,
+      "Ulangan": 1,
+      "Threshold": 0.472239,
+      "F1_Val": 0.526018,
+      "PR_AUC_Val": 0.495888,
+      "F1_Test": 0.491553,
+      "PR_AUC_Test": 0.477671
+    },
+    {
+      "Fraksi": 0.1,
+      "N_Train": 3500,
+      "Ulangan": 2,
+      "Threshold": 0.47107,
+      "F1_Val": 0.524532,
+      "PR_AUC_Val": 0.498977,
+      "F1_Test": 0.49126,
+      "PR_AUC_Test": 0.485483
+    },
+    {
+      "Fraksi": 0.1,
+      "N_Train": 3500,
+      "Ulangan": 3,
+      "Threshold": 0.4813,
+      "F1_Val": 0.520885,
+      "PR_AUC_Val": 0.485827,
+      "F1_Test": 0.48654,
+      "PR_AUC_Test": 0.480592
+    },
+    {
+      "Fraksi": 0.25,
+      "N_Train": 8750,
+      "Ulangan": 1,
+      "Threshold": 0.483883,
+      "F1_Val": 0.535334,
+      "PR_AUC_Val": 0.515408,
+      "F1_Test": 0.502791,
+      "PR_AUC_Test": 0.496435
+    },
+    {
+      "Fraksi": 0.25,
+      "N_Train": 8750,
+      "Ulangan": 2,
+      "Threshold": 0.470366,
+      "F1_Val": 0.532816,
+      "PR_AUC_Val": 0.524773,
+      "F1_Test": 0.504348,
+      "PR_AUC_Test": 0.503826
+    },
+    {
+      "Fraksi": 0.25,
+      "N_Train": 8750,
+      "Ulangan": 3,
+      "Threshold": 0.476114,
+      "F1_Val": 0.533208,
+      "PR_AUC_Val": 0.510386,
+      "F1_Test": 0.496347,
+      "PR_AUC_Test": 0.493975
+    },
+    {
+      "Fraksi": 0.5,
+      "N_Train": 17500,
+      "Ulangan": 1,
+      "Threshold": 0.45258,
+      "F1_Val": 0.539416,
+      "PR_AUC_Val": 0.526662,
+      "F1_Test": 0.50996,
+      "PR_AUC_Test": 0.516109
+    },
+    {
+      "Fraksi": 0.5,
+      "N_Train": 17500,
+      "Ulangan": 2,
+      "Threshold": 0.457733,
+      "F1_Val": 0.54363,
+      "PR_AUC_Val": 0.53591,
+      "F1_Test": 0.508531,
+      "PR_AUC_Test": 0.517248
+    },
+    {
+      "Fraksi": 0.5,
+      "N_Train": 17500,
+      "Ulangan": 3,
+      "Threshold": 0.459937,
+      "F1_Val": 0.540541,
+      "PR_AUC_Val": 0.527909,
+      "F1_Test": 0.502808,
+      "PR_AUC_Test": 0.509362
+    },
+    {
+      "Fraksi": 0.75,
+      "N_Train": 26250,
+      "Ulangan": 1,
+      "Threshold": 0.461993,
+      "F1_Val": 0.544919,
+      "PR_AUC_Val": 0.534278,
+      "F1_Test": 0.513695,
+      "PR_AUC_Test": 0.524266
+    },
+    {
+      "Fraksi": 0.75,
+      "N_Train": 26250,
+      "Ulangan": 2,
+      "Threshold": 0.477066,
+      "F1_Val": 0.547721,
+      "PR_AUC_Val": 0.539306,
+      "F1_Test": 0.514992,
+      "PR_AUC_Test": 0.524569
+    },
+    {
+      "Fraksi": 0.75,
+      "N_Train": 26250,
+      "Ulangan": 3,
+      "Threshold": 0.456172,
+      "F1_Val": 0.54329,
+      "PR_AUC_Val": 0.539665,
+      "F1_Test": 0.51436,
+      "PR_AUC_Test": 0.524302
+    },
+    {
+      "Fraksi": 1.0,
+      "N_Train": 35000,
+      "Ulangan": 1,
+      "Threshold": 0.469521,
+      "F1_Val": 0.546697,
+      "PR_AUC_Val": 0.541506,
+      "F1_Test": 0.517666,
+      "PR_AUC_Test": 0.530011
+    }
+  ],
+  "by_review_length": [
+    {
+      "Kuartil_Jumlah_Kata": "(6.999, 130.0]",
+      "N": 1893,
+      "Proporsi_Spoiler": 0.1183,
+      "F1": 0.2805,
+      "Precision": 0.2891,
+      "Recall": 0.2723,
+      "PR_AUC": 0.2669
+    },
+    {
+      "Kuartil_Jumlah_Kata": "(130.0, 185.0]",
+      "N": 1878,
+      "Proporsi_Spoiler": 0.2077,
+      "F1": 0.3968,
+      "Precision": 0.3541,
+      "Recall": 0.4513,
+      "PR_AUC": 0.3852
+    },
+    {
+      "Kuartil_Jumlah_Kata": "(185.0, 312.0]",
+      "N": 1857,
+      "Proporsi_Spoiler": 0.2994,
+      "F1": 0.5,
+      "Precision": 0.4024,
+      "Recall": 0.6601,
+      "PR_AUC": 0.5053
+    },
+    {
+      "Kuartil_Jumlah_Kata": "(312.0, 1840.0]",
+      "N": 1872,
+      "Proporsi_Spoiler": 0.4087,
+      "F1": 0.6228,
+      "Precision": 0.472,
+      "Recall": 0.915,
+      "PR_AUC": 0.6493
+    }
+  ],
+  "seen_vs_unseen_movies": [
+    {
+      "Kelompok": "Film baru",
+      "N": 7500,
+      "Proporsi_Spoiler": 0.258,
+      "F1": 0.5177,
+      "Precision": 0.4202,
+      "Recall": 0.6739,
+      "PR_AUC": 0.53,
+      "ROC_AUC": 0.745,
+      "Catatan": ""
+    }
+  ]
+}

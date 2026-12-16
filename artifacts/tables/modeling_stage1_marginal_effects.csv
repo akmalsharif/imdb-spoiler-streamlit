@@ -1,0 +1,11 @@
+Faktor,Level,F1,PR_AUC,Recall,Precision
+Algoritma,Complement NB,0.4451,0.4872,0.4234,0.5104
+Algoritma,Logistic Regression,0.4918,0.4935,0.5233,0.4665
+Algoritma,Multinomial NB,0.2812,0.4871,0.2724,0.6308
+Algoritma,Linear SVM,0.4522,0.4575,0.4599,0.4454
+Metode,BoW,0.4715,0.4677,0.4824,0.4621
+Metode,TF-IDF,0.3637,0.495,0.3571,0.5644
+Preprocessing,Basic,0.4326,0.4823,0.4336,0.503
+Preprocessing,Lemmatization,0.4115,0.4801,0.414,0.5171
+Preprocessing,Stemming,0.412,0.4824,0.4144,0.5218
+Preprocessing,Stopword,0.4142,0.4806,0.4171,0.5112

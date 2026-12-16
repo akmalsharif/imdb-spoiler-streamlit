@@ -1,0 +1,4 @@
+Pembanding,"b (final benar, pembanding salah)","c (final salah, pembanding benar)",Acc_Final,Acc_Pembanding,p_value,p_Holm,Kesimpulan (α=0.05)
+Multinomial NB,684,830,0.676,0.6954666666666667,0.00019209939486133766,0.0003841987897226753,Berbeda signifikan
+Complement NB,688,804,0.676,0.6914666666666667,0.0028961805219166296,0.0028961805219166296,Berbeda signifikan
+Linear SVM,442,568,0.676,0.6928,8.218004696295126e-05,0.00024654014088885376,Berbeda signifikan

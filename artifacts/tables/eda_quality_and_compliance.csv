@@ -1,0 +1,10 @@
+Metrik,Nilai,Keterangan
+Total record mentah,573913,Seluruh baris pada IMDB_reviews.json
+Missing / empty review_text,0,"Bernilai null, '', atau whitespace-only"
+Missing / invalid is_spoiler,0,Bukan boolean True/False
+Duplicate review_text (excess),528,Salinan berlebih dari 429 grup identik
+Conflicting labels (grup unik),78,Melibatkan 200 baris berlabel True & False
+movie_id unik,1572,Entitas film berulang; dasar group-aware split
+user_id unik,263407,Entitas pengguna; tidak dipakai sebagai fitur
+Estimasi bersih Aturan A (unique text),573385,Menyisakan 1 instans per review_text valid
+Estimasi bersih Aturan B (konservatif),573307,Tanpa grup konflik; 114.7x batas minimal dosen (5.000)

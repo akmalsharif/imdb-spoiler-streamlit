@@ -1,0 +1,6 @@
+Pattern,Record_Count,Percentage,Description,Preprocessing_Implication
+html_tags,134,0.0233,"Tag HTML (<br />, <i>, <a>)",Bersihkan tag HTML sebelum tokenisasi
+urls,6188,1.0782,Tautan http/https/www,Hapus atau normalisasi token URL
+english_contractions,501859,87.4451,"Kontraksi bahasa Inggris (don't, it's)",Ekspansi kontraksi agar negasi tetap utuh
+non_ascii_chars,61848,10.7765,Karakter Unicode non-ASCII,Normalisasi Unicode (NFKC) secara selektif
+ascii_dominant_>=90pct,573912,99.9998,Dominan huruf ASCII (>=90% alfabet),Konfirmasi dominasi bahasa Inggris (hindari stemmer ID)
