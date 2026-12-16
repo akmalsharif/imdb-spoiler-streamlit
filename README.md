@@ -9,9 +9,9 @@ Klasifikasi deteksi spoiler dari ulasan film IMDb menggunakan text mining dan su
 | Nama | NRP |
 | --- | --- |
 | Regina Avril | 5052231021 |
-| Keira Myeisharinna | 50522321006 |
+| Keira Myeisharinna | 5052231006 |
 | M Rayvan Guevhara | 5052231029 |
-| Akmal Sharif | 50522313034 |
+| Akmal Sharif | 5052231034 |
 
 ## Deskripsi Proyek
 
